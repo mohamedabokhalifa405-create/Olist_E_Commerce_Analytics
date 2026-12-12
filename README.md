@@ -29,6 +29,66 @@ Interactive analysis of the Brazilian E-Commerce Public Dataset by Olist using P
 
 https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
+🧮 DAX Measures
+
+The following DAX measures were created to calculate key business performance indicators.
+
+1. Total Customers
+
+Total Customers =
+DISTINCTCOUNT('olist_customers_dataset'[customer_unique_id])
+
+Calculates the total number of unique customers.
+
+2. Total Products Sold
+
+Total Products Sold =
+COUNTROWS('olist_order_items_dataset')
+
+Counts the total number of order item records.
+
+3. Distinct Products Sold
+
+Distinct Products Sold =
+DISTINCTCOUNT('olist_order_items_dataset'[product_id])
+
+Calculates the number of distinct products sold.
+
+4. Average Review Score
+
+Average Review Score =
+AVERAGE('olist_order_reviews_dataset'[review_score])
+
+Calculates the average customer review score.
+
+5. Cancelled Orders
+
+Cancelled Orders =
+CALCULATE(
+    [Total Orders],
+    'olist_orders_dataset'[order_status] = "canceled"
+)
+
+Calculates the total number of cancelled orders.
+
+6. Cancellation Rate
+
+Cancellation Rate =
+DIVIDE([Cancelled Orders], [Total Orders], 0)
+
+Calculates the percentage of cancelled orders.
+
+DAX Functions Used
+
+* DISTINCTCOUNT
+* COUNTROWS
+* AVERAGE
+* CALCULATE
+* DIVIDE
+
+
+
+
 👨‍💻 Author
 
 Mohamed Tarek
