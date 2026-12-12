@@ -29,6 +29,10 @@ Interactive analysis of the Brazilian E-Commerce Public Dataset by Olist using P
 
 https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
+Download Power BI Dashboard
+
+[Download Olist Power BI Dashboard (.pbix)](https://drive.google.com/file/d/1Qu7GObmY3gwGzn4QJ17__dIuxXVHiZCs/view?usp=sharing)
+
 🧮 DAX Measures
 
 The following DAX measures were created to calculate key business performance indicators.
