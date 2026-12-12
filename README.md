@@ -17,13 +17,13 @@ Interactive analysis of the Brazilian E-Commerce Public Dataset by Olist using P
 
 1. Overview Dashboard
 ![Overview](./first.png)
-2. Customers Analysis
+2. Orders & Delivery Analysis
 ![Customers](./second.png)
 
 3. Products Analysis
 ![Products](./third.png)
 
-4. Orders & Delivery Analysis
+4. Customers Analysis
 ![Orders & Delivery](./fourd.png)
 📂 Dataset Source
 
